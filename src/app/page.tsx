@@ -32,4 +32,4 @@ export default function Page(){
       <footer className="text-center p-4 bg-blue-600 text-white mt-auto">© 2026</footer>
     </div>
   );
-}cd
+}
